@@ -1,2 +1,7 @@
 documentacion1,documentacion2
+<<<<<<< HEAD
 Referencias lecturas infantiles
+=======
+Harry Potter y la piedra filosofal, J.K. Rowlling
+Harry Potter y el caliz de fuego, J.K. Rowlling
+>>>>>>> harrypotter
